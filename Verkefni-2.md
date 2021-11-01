@@ -1,5 +1,7 @@
 # 2.1 | Raðtengd lokuð rás
 
+### Fáðu rauða LED peru til að loga á brauðbretti með einu 220 ohm viðnámi og 5V aflgjafa (Arduino) raðtengdri lokaðri rás. 
+
 > ![mynd](https://raw.githubusercontent.com/rbwldrf/TS-VESM1-21H/main/v1/000.png)
 
 # 2.7 | Ohm's lögmálið
