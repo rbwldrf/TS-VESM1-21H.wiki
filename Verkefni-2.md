@@ -8,7 +8,7 @@
 
 ### Hversu björt geta LED orðið (mcd) ?
 
-> LED geta orðið að hámarki 250 mcd.
+> LED geta undir venjulegum kringumstæðum orðið 250 mcd.
 
 ### Hvað eru hitaþolmörk LED?
 
@@ -23,3 +23,16 @@
 ### Í lokaðri raðtengdri rás með 9V batterí sem aflgjafa með 40mA straum. Hvað ætti viðnámið að vera?
 
 > 9V (voltage) / 0.04 amp (current) = 225 Ω (resistance)
+
+# 2.13 | Takki og LED
+
+### Settu upp rás með push switch button sem kveikir á LED peru.
+
+> ![mynd](https://raw.githubusercontent.com/rbwldrf/TS-VESM1-21H/main/v1/001.png)
+
+# 2.16 | Hliðtengd rás með LEDs
+
+### Í myndbandinu sem sýnir LED Matrix eru 8 LEDS hliðtengd með 220 ohm viðnám hvert til að allar LEDs gefi frá sér þokkalega birtu og 13,6 mA straum. En hvað þarf spennan að vera frá orkugjafanum?
+
+> 1 / ( 8 / 220 Ω ) = 27.5 Ω
+
