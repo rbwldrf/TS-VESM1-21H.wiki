@@ -4,7 +4,7 @@
 
 > ![mynd](https://raw.githubusercontent.com/rbwldrf/TS-VESM1-21H/main/v1/000.png)
 
-> ![mynd](https://raw.githubusercontent.com/rbwldrf/TS-VESM1-21H/main/v1/002.png)
+> ![mynd](https://raw.githubusercontent.com/rbwldrf/TS-VESM1-21H/main/v1/002.jpg)
 
 # 2.2 | Viðnám
 
