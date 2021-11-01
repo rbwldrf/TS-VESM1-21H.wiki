@@ -14,6 +14,14 @@
 
 > Hitaþolmörk LED eru frá -40°C upp til 85°C.
 
+# 2.5 | Spenna, Forward Voltage, og KVL lögmálið
+
+### Hvert er Forward Voltage á rauðri LED?
+
+> 
+
+> FV á rauðri LED-peru er 
+
 # 2.7 | Ohm's lögmálið
 
 ### Með Arduino (5V) sem aflgjafa og 220 ohm viðnám á brauðbretti í lokaðri raðtengdri rás. Hver er straumurinn?
