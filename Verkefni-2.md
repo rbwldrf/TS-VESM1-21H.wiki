@@ -4,6 +4,16 @@
 
 > ![mynd](https://raw.githubusercontent.com/rbwldrf/TS-VESM1-21H/main/v1/000.png)
 
+# 2.4 | LED datasheet
+
+### Hversu björt geta LED orðið (mcd) ?
+
+> LED geta orðið að hámarki 250 mcd.
+
+### Hvað eru hitaþolmörk LED?
+
+> Hitaþolmörk LED eru frá -40°C upp til 85°C.
+
 # 2.7 | Ohm's lögmálið
 
 ### Með Arduino (5V) sem aflgjafa og 220 ohm viðnám á brauðbretti í lokaðri raðtengdri rás. Hver er straumurinn?
