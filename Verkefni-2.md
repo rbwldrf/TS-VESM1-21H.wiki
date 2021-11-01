@@ -4,6 +4,20 @@
 
 > ![mynd](https://raw.githubusercontent.com/rbwldrf/TS-VESM1-21H/main/v1/000.png)
 
+> ![mynd](https://raw.githubusercontent.com/rbwldrf/TS-VESM1-21H/main/v1/002.png)
+
+# 2.2 | Viðnám
+
+### 1. Mældu viðnámið sem þú notaðir í 2.1 með mælir, stemmir það?
+
+Mælirinn segir að viðnám sé 0.24 amp.
+
+### 2. Lestu úr litahringjunum á viðnáminu, færðu sömu tölu?
+
+Á viðnáminu eru hringirnir tveir rauðir, einn svartur, einn svartur, og brúnn, sem samsvarar 220 mA.
+
+
+
 # 2.4 | LED datasheet
 
 ### Hversu björt geta LED orðið (mcd) ?
